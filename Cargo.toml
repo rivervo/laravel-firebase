@@ -1,0 +1,23 @@
+[package]
+name = "laravel-firebase"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "Firebase Admin SDK for Laravel Rust: Cloud Messaging and Auth. A port of kreait/laravel-firebase."
+repository = "https://github.com/rivervo/laravel-firebase"
+readme = "README.md"
+keywords = ["laravel", "firebase", "fcm", "push", "auth"]
+categories = ["web-programming", "api-bindings", "authentication"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE.md", "CHANGELOG.md", "rustfmt.toml"]
+
+[dependencies]
+laravel-rust = { version = "0.1.4", default-features = false }
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+jsonwebtoken = { version = "12.0.0", default-features = false, features = ["use_pem", "rust_crypto"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.4", default-features = false }
