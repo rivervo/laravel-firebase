@@ -14,7 +14,7 @@
 - [Errors](#errors)
 - [Testing](#testing)
 - [Differences from PHP](#differences-from-php)
-- [Not yet ported (planned for 0.2)](#not-yet-ported-planned-for-02)
+- [Not yet ported (planned for a later release)](#not-yet-ported-planned-for-a-later-release)
 - [License](#license)
 
 ## Installation
@@ -257,7 +257,7 @@ cargo test
 - **`set_default_project`** changes the manager's default, not the configuration.
 - **Proxy and timeout** are applied per request; Guzzle middlewares have no counterpart.
 
-## Not yet ported (planned for 0.2)
+## Not yet ported (planned for a later release)
 
 - **Realtime Database**, **Cloud Firestore**, **Cloud Storage**, **Remote Config**, **App Check** and **Dynamic Links** (`database()`, `firestore()`, `storage()`, `remoteConfig()`, `appCheck()`), with their settings (`FIREBASE_DATABASE_URL`, `auth_variable_override`, `FIREBASE_STORAGE_DEFAULT_BUCKET`, `firestore.database`).
 - **Credential auto-discovery** without `FIREBASE_CREDENTIALS`/`GOOGLE_APPLICATION_CREDENTIALS`: Google's well-known file and the GCE/Cloud Run metadata server.
