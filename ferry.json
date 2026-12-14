@@ -1,0 +1,31 @@
+{
+  "ports": "kreait/laravel-firebase",
+  "parity": "early",
+  "missing": [
+    "Realtime Database",
+    "Cloud Firestore",
+    "Cloud Storage",
+    "Remote Config",
+    "App Check",
+    "Dynamic Links",
+    "Credential auto-discovery (Google's well-known file, GCE/Cloud Run metadata server)",
+    "HTTP request logging to log channels (FIREBASE_HTTP_LOG_CHANNEL, FIREBASE_HTTP_DEBUG_LOG_CHANNEL)",
+    "Custom HTTP client middlewares (guzzle_middlewares)",
+    "Cloud Messaging: app instance info (getAppInstance)",
+    "Cloud Messaging: unsubscribeFromAllTopics",
+    "Cloud Messaging: typed AndroidConfig, ApnsConfig and WebPushConfig builders",
+    "Cloud Messaging: message helpers (withHighestPossiblePriority, withDefaultSounds and others)",
+    "Auth: listing users",
+    "Auth: importing users",
+    "Auth: deleting several users at once",
+    "Auth: session cookies",
+    "Auth: email action links (password reset, verification, sign-in)",
+    "Auth: signing in as a user (signIn*)",
+    "Auth: dedicated methods to disable and enable users",
+    "Auth: multi-factor authentication",
+    "Auth: linking and unlinking providers",
+    "Auth: removing attributes on update",
+    "Auth: tenant management",
+    "Auth emulator (FIREBASE_AUTH_EMULATOR_HOST)"
+  ]
+}
